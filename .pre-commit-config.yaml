@@ -139,7 +139,7 @@ repos:
         pass_filenames: false
 
   - repo: https://github.com/henryiii/validate-pyproject-schema-store
-    rev: "1ccff524cd7a8cd863b39d916f6d7ad47e5e667d" # frozen: 2026.11.20
+    rev: "0a6bb6f0748d199f74ebbf93304c8afca95a1a58" # frozen: 2026.11.27
     hooks:
       - id: validate-pyproject
 
