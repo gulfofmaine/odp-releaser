@@ -526,26 +526,3 @@ jobs:
           fi
 
           exit "$fail"
-
-  pass:
-    name: All checks passed
-    if: always()
-    needs:
-      [
-        lint,
-        checks,
-        e2e-payload,
-        e2e-notify,
-        e2e-bump-commit,
-        e2e-bump-pr,
-        e2e-action-self-install,
-        e2e-assert,
-        e2e-sync,
-      ]
-    runs-on: ubuntu-slim
-    timeout-minutes: 2
-    steps:
-      - name: Decide whether the needed jobs succeeded or failed
-        uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # v1.3.0
-        with:
-          jobs: ${{ toJSON(needs) }}
