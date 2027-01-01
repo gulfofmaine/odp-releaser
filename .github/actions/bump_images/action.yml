@@ -379,7 +379,7 @@ runs:
         inputs.dry_run != 'true' && inputs.stage_only != 'true' &&
         steps.bump.outputs.changed == 'true' && steps.bump.outputs.update_mode
         == 'pull_request'
-      uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.1 # zizmor: ignore[superfluous-actions]
+      uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.1 # zizmor: ignore[superfluous-actions]
       with:
         token: ${{ inputs.token }}
         branch: ${{ steps.bump.outputs.branch_name }}
